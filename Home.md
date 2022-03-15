@@ -2,9 +2,9 @@ Welcome to the WebCalculator wiki!
 
 TODO
 1. Add other functions
-  1. Square table
-  2. Interest calculator
-  3. Multiplication table
+  > 1. Square table
+  > 2. Interest calculator
+  > 3. Multiplication table
 
 Done
 1. Add background image (temporary)
