@@ -7,6 +7,6 @@ TODO
   > 3. Multiplication table
 
 Done
-1. Add background image (temporary)
-2. Add color picker
-3. root (square/cube)
+>1. Add background image (temporary)
+>2. Add color picker
+>3. root (square/cube)
