@@ -4,5 +4,5 @@ Welcome to the WebCalculator wiki!
 3. Add other functions
   1. Square table
   2. Interest calculator
-  3. root (square/cube/poly)
+  3.~~root (square/cube/poly)~~
   4. Multiplication table
