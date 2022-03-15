@@ -5,6 +5,7 @@ TODO
   > 1. Square table
   > 2. Interest calculator
   > 3. Multiplication table
+2. Add logo
 
 Done
 >1. Add background image (temporary)
